@@ -1,0 +1,11 @@
+{
+  "appId": "com.ccna.pocket",
+  "appName": "CCNA Pocket",
+  "webDir": "www",
+  "backgroundColor": "#F3EDE0",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false },
+  "plugins": {
+    "StatusBar": { "overlaysWebView": false }
+  }
+}
